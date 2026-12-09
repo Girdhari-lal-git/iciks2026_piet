@@ -60,6 +60,20 @@ const committeeData = {
       organization: "Department of Applied Sciences"
     }
   ],
+  organizingSecretaries: [
+    {
+      id: 6,
+      name: "Dr. Garima Kachhara",
+      role: "Associate Professor",
+      organization: "Department of Applied Sciences"
+    },
+    {
+      id: 7,
+      name: "Dr. Prince Dawar",
+      role: "Associate Professor",
+      organization: "Department of Applied Sciences"
+    }
+  ],
   organizingMembers: [
     {
       sNo: 1,
@@ -484,6 +498,7 @@ const CommitteesSection = () => {
           <CommitteeSection title="PATRON" members={committeeData.patron} startIndex={1} />
           <CommitteeSection title="CHAIRPERSON" members={committeeData.chairperson} startIndex={2} />
           <CommitteeSection title="CONVENERS" members={committeeData.conveners} startIndex={3} />
+          <CommitteeSection title="ORGANIZING SECRETARIES" members={committeeData.organizingSecretaries} startIndex={4} />
           <CommitteeSection title="ORGANIZING MEMBERS" members={committeeData.organizingMembers} startIndex={5} />
           <CommitteeSection title="TECHNICAL AND DOCUMENTATION COMMITTEE" members={committeeData.technicalDocumentationCommittee} startIndex={23} />
           <CommitteeSection title="HOSPITALITY AND LOGISTICS COMMITTEE" members={committeeData.hospitalityLogisticsCommittee} startIndex={34} />

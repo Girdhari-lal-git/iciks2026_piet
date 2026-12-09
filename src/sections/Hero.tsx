@@ -211,7 +211,7 @@ export const Hero = () => {
           </div>
 
           {/* In Collaboration With & Publishing Partner Badges */}
-          <div className="flex flex-wrap items-stretch justify-center gap-3 sm:gap-4 mt-1 w-full max-w-3xl">
+          <div className="flex flex-wrap items-stretch justify-center gap-3 sm:gap-4 mt-1 w-full max-w-4xl">
             {/* In Collaboration with Bhishma */}
             <div className="flex items-center gap-3 px-4 py-2 rounded-2xl bg-black/45 border border-[#F59E0B]/40 backdrop-blur-md text-left transition-all duration-200 hover:border-[#FBBF24]/70 shadow-lg flex-1 min-w-[280px]">
               <div className="relative w-10 h-10 rounded-full overflow-hidden flex-shrink-0 bg-white p-0.5 border border-[#F59E0B]/50 shadow-sm">
@@ -260,6 +260,29 @@ export const Hero = () => {
                 </span>
               </div>
             </a>
+
+            {/* Knowledge Partner: Center of Human Sciences, Rishihood University */}
+            <div className="flex items-center gap-3 px-4 py-2 rounded-2xl bg-black/45 border border-[#F59E0B]/40 backdrop-blur-md text-left transition-all duration-200 hover:border-[#FBBF24]/70 shadow-lg flex-1 min-w-[280px]">
+              <div className="relative w-10 h-10 rounded-full overflow-hidden flex-shrink-0 bg-[#FFFDF7] border border-[#F59E0B]/50 shadow-sm flex items-center justify-center">
+                 <div className="relative h-10 w-16 rounded-lg overflow-hidden flex-shrink-0 bg-[#4A150D] p-1 border border-[#EA580C]/40 flex items-center justify-center shadow-sm">
+                <Image
+                  src="/assets/pics/CHS-rishihood.png"
+                  alt="Center of Human Sciences - Rishihood University"
+                  width={64}
+                  height={40}
+                  className="w-full h-full object-contain"
+                />
+              </div> </div>
+              <div className="flex flex-col justify-center">
+                <span className="text-[10px] uppercase font-extrabold tracking-widest text-[#FBBF24]">Knowledge Partner</span>
+                <span className="text-xs sm:text-sm font-bold text-[#FFFDF7] leading-tight">
+                  Center of Human Sciences
+                </span>
+                <span className="text-[9px] text-[#FED7AA]/80 leading-tight mt-0.5">
+                  Rishihood University
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
